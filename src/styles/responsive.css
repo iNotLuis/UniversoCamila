@@ -1,0 +1,137 @@
+/* Mobile-first base ya optimizada para Android */
+.hero {
+  min-height: 100dvh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+@media (max-width: 767px) {
+  .top-nav {
+    top: 10px;
+    flex-wrap: wrap;
+    padding: 0.55rem 0.9rem;
+    border-radius: 24px;
+  }
+
+  .top-nav__brand {
+    font-size: 0.88rem;
+    letter-spacing: 0.08em;
+  }
+
+  .top-nav__links {
+    display: none;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.35rem;
+    width: 100%;
+    padding-top: 0.55rem;
+    margin-top: 0.35rem;
+    border-top: 1px solid var(--border-glass);
+    overflow-x: visible;
+  }
+
+  .top-nav.is-open .top-nav__links {
+    display: flex;
+  }
+
+  .top-nav__links a {
+    min-height: 44px;
+    display: flex;
+    align-items: center;
+    padding: 0.6rem 0.85rem;
+    font-size: 0.95rem;
+    border-radius: 14px;
+  }
+
+  .music-player {
+    right: 12px;
+    bottom: calc(12px + env(safe-area-inset-bottom, 0px));
+    max-width: calc(100vw - 82px);
+    border-radius: 22px;
+  }
+
+  .music-player__volume {
+    width: 54px;
+  }
+
+  .poem-modal__nav {
+    flex-direction: column;
+  }
+
+  .poem-modal__nav .btn-ghost,
+  .poem-modal__nav .btn-cosmic {
+    width: 100%;
+  }
+
+  .constellation__sky {
+    min-height: 310px;
+    aspect-ratio: 1 / 1;
+  }
+
+  .letter-sheet__top {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .farewell__actions {
+    flex-direction: column;
+  }
+
+  .farewell__actions .btn-cosmic,
+  .farewell__actions .btn-ghost {
+    width: 100%;
+  }
+}
+
+@media (min-width: 768px) {
+  .top-nav__toggle {
+    display: none;
+  }
+
+  .top-nav__links {
+    display: flex;
+  }
+
+  .top-nav__links a {
+    font-size: 0.9rem;
+    padding: 0.4rem 0.75rem;
+  }
+
+  .gallery__album {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.85rem;
+  }
+
+  .tilt-left {
+    transform: rotate(-1.5deg);
+  }
+
+  .tilt-right {
+    transform: rotate(1.6deg);
+  }
+
+  .tilt-none {
+    transform: rotate(0deg);
+  }
+
+  .poems__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .constellation__layout {
+    grid-template-columns: 1.35fr 0.85fr;
+    gap: 1.75rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .section {
+    padding-inline: 2.5rem;
+  }
+
+  .poems__grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
